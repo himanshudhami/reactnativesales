@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Sales Rep App",
+    "slug": "salesapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.salesapp.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to your location to track client visit locations.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs access to your location to track client visit locations in the background.",
+        "UIBackgroundModes": ["location", "fetch"]
+      }
+    },
+    "android": {
+      "package": "com.salesapp.mobile",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Sales Rep App to use your location to track client visits.",
+          "locationAlwaysPermission": "Allow Sales Rep App to use your location to track client visits in the background.",
+          "locationWhenInUsePermission": "Allow Sales Rep App to use your location to track client visits."
+        }
+      ]
+    ]
+  }
+}
